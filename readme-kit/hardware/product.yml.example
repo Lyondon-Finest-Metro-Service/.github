@@ -1,0 +1,48 @@
+# The sheet of a project of Lyondon-Finest-Metro-Service — readme-kit/hardware/product.yml.example of Lyondon-Finest-Metro-Service/.github, regenerated at each
+# deployment of the site of Lyondon-Finest-Metro-Service (https://lyondon-finest-metro-service.github.io/) from its configuration.
+#
+# Copy it ONCE to hardware/product.yml in the repository of the project, then fill it: that file is
+# the sheet the site reads, never this one.
+#
+# Each field is under a comment that says what it must be. A required field is empty: until name,
+# section and status are filled, the site leaves the project out of its catalog; until each other
+# one is, it publishes the project without it. Its report — and the check of a member in the CI of
+# the project — names each field to fill. An optional field is commented out:
+# uncomment it to write it. A field that is not below is ignored, and said. The guide of the members,
+# readme-kit/README.md of Lyondon-Finest-Metro-Service/.github, says the whole contract.
+
+# name — required; text.
+name:
+
+# section — required; text: one of `homologation`.
+section:
+
+# status — required; text: one of `released`.
+status:
+
+# poster — optional; text: the path of the poster in `hardware/`, a file of one of these formats: `.png`, `.jpg`, `.jpeg`, `.webp`, `.avif`.
+# poster:
+
+# readmeImage — optional; text: the image the header of its README shows in place of the poster, by its path in `hardware/`, a file of one of the formats of the poster.
+# readmeImage:
+
+# kinds — optional; list of text: the natures of the project, each one of `hardware`, `firmware`, `software`, `web`, `custom` — an empty list declares none.
+# kinds:
+
+# custom — optional; text: what the project is, the label of the nature `custom`: written when `kinds` holds `custom`, and only then.
+# custom:
+
+# url — optional; text: an https:// URL, the page of the project.
+# url:
+
+# docs — optional; text: an https:// URL, the documentation of the project where it lives.
+# docs:
+
+# tagline — required; text.
+tagline:
+
+# description — required; list of text.
+description:
+
+# basedOn — optional; text.
+# basedOn:
