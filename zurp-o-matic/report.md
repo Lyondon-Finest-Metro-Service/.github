@@ -26,17 +26,13 @@ Comparison: with the snapshot published (Lyondon-Finest-Metro-Service/.github, z
 
 ## Members against the README kit
 
-5 member(s) checked against the README kit — the header and the footer blocks of their README.md, their signal workflow against readme-kit/zurp-site.yml, and their CI for the line of the check of readme-kit/member-check.yml: 9 notice(s), nothing left out of the publication.
+5 member(s) checked against the README kit — the header and the footer blocks of their README.md, their signal workflow against readme-kit/zurp-site.yml, and their CI for the line of the check of readme-kit/member-check.yml: 5 notice(s), nothing left out of the publication.
 
 ### Members out of step with the README kit (the product is published)
 
 - repository Consigne: no .gitea/workflows/ci.yml — the check of the organisation does not run in its CI; paste the line of readme-kit/member-check.yml of the README kit in it, once, as is
-- repository Consigne, README.md: no header block — paste readme-kit/repos/consigne.md of the README kit once, as is
 - repository Depot: no .gitea/workflows/ci.yml — the check of the organisation does not run in its CI; paste the line of readme-kit/member-check.yml of the README kit in it, once, as is
-- repository Depot, README.md: no header block — paste readme-kit/repos/depot.md of the README kit once, as is
 - repository Derniere-rame: no .gitea/workflows/ci.yml — the check of the organisation does not run in its CI; paste the line of readme-kit/member-check.yml of the README kit in it, once, as is
-- repository Derniere-rame, README.md: no header block — paste readme-kit/repos/derniere-rame.md of the README kit once, as is
 - repository Main-courante: no .gitea/workflows/ci.yml — the check of the organisation does not run in its CI; paste the line of readme-kit/member-check.yml of the README kit in it, once, as is
-- repository Main-courante, README.md: no header block — paste readme-kit/repos/main-courante.md of the README kit once, as is
 - repository seedfault: no .gitea/workflows/ci.yml — the check of the organisation does not run in its CI; paste the line of readme-kit/member-check.yml of the README kit in it, once, as is
 
