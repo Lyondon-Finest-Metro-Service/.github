@@ -359,7 +359,10 @@
         "fr": "Affiche provisoire : un plan d'ingénieur de trois engrenages engrenés en triangle, donc bloqués, tamponné APPROVED, sous le slogan « Trust me, I'm an engineer »."
       },
       "repo": "https://github.com/Lyondon-Finest-Metro-Service/seedfault",
-      "release": null,
+      "release": {
+        "tag": "v1.0.0",
+        "publishedAt": "2026-12-30T13:28:13.000Z"
+      },
       "license": {
         "spdx_id": "GPL-3.0",
         "name": "GNU General Public License v3.0"

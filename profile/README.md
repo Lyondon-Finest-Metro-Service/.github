@@ -43,7 +43,7 @@
 <table>
 <tr>
 <td width="112"><a href="https://github.com/Lyondon-Finest-Metro-Service/seedfault"><img src="https://github.com/Lyondon-Finest-Metro-Service/seedfault/raw/HEAD/hardware/seedfault.webp" alt="seedfault" width="100"></a></td>
-<td><b><a href="https://github.com/Lyondon-Finest-Metro-Service/seedfault">seedfault</a></b><br><sub><code>released</code></sub></td>
+<td><b><a href="https://github.com/Lyondon-Finest-Metro-Service/seedfault">seedfault</a></b><br><sub><code>released</code> · <a href="https://github.com/Lyondon-Finest-Metro-Service/seedfault/releases">v1.0.0</a></sub></td>
 </tr>
 </table>
 
