@@ -8,7 +8,7 @@
       "slug": "seedfault",
       "origin": "repository seedfault",
       "name": "seedfault",
-      "section": "homologation",
+      "section": "Homologation",
       "status": "released",
       "kinds": [
         "software"
@@ -30,6 +30,18 @@
       "basedOn": {
         "en": "Beaver",
         "fr": "Castor"
+      },
+      "slogan": {
+        "en": "Fewer teeth, more strawberries.",
+        "fr": "Moins de dents, plus de fraises."
+      },
+      "category": {
+        "en": "Automatic planter",
+        "fr": "Planteur automatique"
+      },
+      "posterAlt": {
+        "en": "Provisional poster: an engineering drawing of three gears meshed in a triangle, therefore locked, stamped APPROVED, under the slogan “Trust me, I'm an engineer”.",
+        "fr": "Affiche provisoire : un plan d'ingénieur de trois engrenages engrenés en triangle, donc bloqués, tamponné APPROVED, sous le slogan « Trust me, I'm an engineer »."
       },
       "repo": "https://github.com/Lyondon-Finest-Metro-Service/seedfault",
       "release": null,
@@ -137,33 +149,6 @@
     }
   ],
   "problems": [
-    {
-      "kind": "sheet-field-ignored",
-      "severity": "notice",
-      "repo": "seedfault",
-      "release": null,
-      "file": "hardware/product.yml",
-      "field": "slogan",
-      "message": "repository seedfault (hardware/product.yml): field `slogan`: unknown field — ignored, the product is published without it"
-    },
-    {
-      "kind": "sheet-field-ignored",
-      "severity": "notice",
-      "repo": "seedfault",
-      "release": null,
-      "file": "hardware/product.yml",
-      "field": "category",
-      "message": "repository seedfault (hardware/product.yml): field `category`: unknown field — ignored, the product is published without it"
-    },
-    {
-      "kind": "sheet-field-ignored",
-      "severity": "notice",
-      "repo": "seedfault",
-      "release": null,
-      "file": "hardware/product.yml",
-      "field": "posterAlt",
-      "message": "repository seedfault (hardware/product.yml): field `posterAlt`: unknown field — ignored, the product is published without it"
-    },
     {
       "kind": "sheet-field-ignored",
       "severity": "notice",

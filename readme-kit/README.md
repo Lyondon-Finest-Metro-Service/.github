@@ -72,8 +72,8 @@ The report of the site's build names the repository and the fault.
 | Field | Required | By language | Value |
 |---|---|---|---|
 | `name` | Yes | No | text |
-| `section` | Yes | No | text: one of `homologation` |
-| `status` | Yes | No | text: one of `released` |
+| `section` | Yes | No | text: one of `Exploitation`, `Stations`, `Matériel roulant`, `Homologation` |
+| `status` | Yes | No | text: one of `released`, `works`, `closed` |
 | `poster` | No | No | text: path of the poster in `hardware/` (§ 3) |
 | `readmeImage` | No | No | text: the image the header of its README shows in place of the poster, by its path in `hardware/`, a file of one of the formats of the poster |
 | `kinds` | No | No | list of text: the natures of the project, each one of `hardware`, `firmware`, `software`, `web`, `custom` — an empty list declares none |
@@ -83,6 +83,9 @@ The report of the site's build names the repository and the fault.
 | `tagline` | Yes | Yes | text |
 | `description` | Yes | Yes | list of text |
 | `basedOn` | No | Yes | text |
+| `slogan` | No | Yes | text |
+| `category` | No | Yes | text |
+| `posterAlt` | No | Yes | text |
 
 | Type | Value |
 |---|---|
@@ -106,6 +109,9 @@ docs: …  # optional
 tagline: …
 description: …
 basedOn: …  # optional
+slogan: …  # optional
+category: …  # optional
+posterAlt: …  # optional
 ```
 
 ### Faults in a field
@@ -160,8 +166,8 @@ tagline:
 
 | Field | Values |
 |---|---|
-| `section:` | `homologation` |
-| `status:` | `released` |
+| `section:` | `Exploitation`, `Stations`, `Matériel roulant`, `Homologation` |
+| `status:` | `released`, `works`, `closed` |
 
 The sections are in the order of the catalog. The status is written by hand. The site does not deduce
 it from the releases.
@@ -215,7 +221,7 @@ with several rows requires all of them.
 | No nature declared: `kinds:` absent, or an empty list | Warning | Nothing |
 | Nature out of this table, or listed twice | Warning, whatever the status | Notice |
 | `custom` without its label, or the label without `custom` | Warning, whatever the status | Notice |
-| Requirement not met | Warning, whatever the status | Notice |
+| Requirement not met | Warning, whatever the status | Notice, listed apart at `released`, the status Lyondon-Finest-Metro-Service publishes |
 
 None of them fails the check. The build publishes the project whatever its natures, the strict mode
 included. Its report uses the words of the check.

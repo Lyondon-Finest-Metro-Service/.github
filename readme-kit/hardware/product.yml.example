@@ -14,10 +14,10 @@
 # name — required; text.
 name:
 
-# section — required; text: one of `homologation`.
+# section — required; text: one of `Exploitation`, `Stations`, `Matériel roulant`, `Homologation`.
 section:
 
-# status — required; text: one of `released`.
+# status — required; text: one of `released`, `works`, `closed`.
 status:
 
 # poster — optional; text: the path of the poster in `hardware/`, a file of one of these formats: `.png`, `.jpg`, `.jpeg`, `.webp`, `.avif`.
@@ -46,3 +46,12 @@ description:
 
 # basedOn — optional; text.
 # basedOn:
+
+# slogan — optional; text.
+# slogan:
+
+# category — optional; text.
+# category:
+
+# posterAlt — optional; text.
+# posterAlt:
