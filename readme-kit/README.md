@@ -15,8 +15,9 @@ them: the next deployment overwrites them.
 | [`repos/`](repos/) | Header of each product's README, one file per product |
 | [`footer.md`](footer.md) | Footer of every product's README |
 | [`zurp-site.yml`](zurp-site.yml) | Signal workflow of every product repository (§ 7) |
-| [`member-check.yml`](member-check.yml) | Step of CI of every product repository, which runs the check of a member (§ 8) |
-| [`check/`](check/) | Check of a member and configuration of Lyondon-Finest-Metro-Service, fetched by that step (§ 8) |
+| [`zurp-check.yml`](zurp-check.yml) | Workflow that runs the check of a member in the CI of a product repository (§ 8) |
+| [`member-check.yml`](member-check.yml) | Step of CI that runs the same check, for a repository that already has a CI (§ 8) |
+| [`check/`](check/) | Check of a member and configuration of Lyondon-Finest-Metro-Service, fetched by that workflow or that step (§ 8) |
 
 ## Starting a project
 
@@ -29,7 +30,7 @@ Each file is copied once. The copy belongs to the project.
 5. Write the text of the README, and choose the licence of the project.
 6. Paste the footer, [`footer.md`](footer.md), in the README (§ 6).
 7. Copy [`zurp-site.yml`](zurp-site.yml), as is, to `.github/workflows/zurp-site.yml` (§ 7).
-8. Paste the step of [`member-check.yml`](member-check.yml) in `.gitea/workflows/ci.yml` (§ 8).
+8. Copy [`zurp-check.yml`](zurp-check.yml), as is, to `.github/workflows/zurp-check.yml`. If the project already has a CI, paste the step of [`member-check.yml`](member-check.yml) in it instead (§ 8).
 9. Once the site has published the project, paste its header, its file in [`repos/`](repos/), in the README (§ 6).
 
 | In the example of a sheet | Handling |
@@ -243,11 +244,14 @@ Both are optional.
 
 | Case | Result | Report of the build and check of a member (§ 8) |
 |---|---|---|
-| No `poster:` in the sheet | Product published without a poster. The header shows the image of `readmeImage:`, or none | Said, with the field |
-| File of `poster:` absent, out of `hardware/`, of another format, or not an image | Product published without a poster. The header shows the image of `readmeImage:`, or none | Said, with the field |
+| No `poster:` in the sheet | Product published without a poster. The header shows the image of `readmeImage:`, or none | Notice, with the field: permitted |
+| File of `poster:` absent, out of `hardware/`, of another format, or not an image | Product published without a poster. The header shows the image of `readmeImage:`, or none | Fault, with the field |
 | No `readmeImage:` in the sheet | The header shows the poster | Nothing |
-| File of `readmeImage:` absent, out of `hardware/`, of another format, or not an image | Product published without it. The header shows the poster, or no image without a poster | Said, with the field and the file |
+| File of `readmeImage:` absent, out of `hardware/`, of another format, or not an image | Product published without it. The header shows the poster, or no image without a poster | Fault, with the field and the file |
 | Image of one of the formats, under the extension of another | Image published | Warning of the check only |
+
+A notice never fails the build of the site. A fault fails it when the organisation uses the strict mode.
+The check of a member passes on both, with a warning.
 
 A path out of `hardware/` is never read. A change of image may ask to paste the header
 again (§ 6).
@@ -277,6 +281,23 @@ To have another tab, ask for it (§ 2).
 | `<name>.<lang>.md`, a tab above | Given to the site, which shows it as a tab |
 | `<name>.<lang>.md`, any other name | Given to the site, which chooses what it does with it |
 | Any other `.md` file | Left out. The report of the build says so |
+
+An image shown by a page is left out in these cases:
+
+| Image | Example |
+|---|---|
+| Absent from the repository | Wrong path, or file not pushed |
+| Out of `hardware/` | `../../docs/plan.png` |
+| Given by an address on the web | `https://…`, a badge for instance |
+| Of another format than `.png`, `.jpg`, `.jpeg`, `.webp`, `.avif` | `.svg`, `.gif` |
+| Unreadable | Damaged file, or file that is not an image of these formats |
+
+| Effect | Value |
+|---|---|
+| Image | Not given to the site, which cannot show it |
+| Page, and the rest of the manual | Published |
+| Report of the build, and check of a member (§ 8) | Fault, with the file of the manual and the image. The check passes, with a warning |
+| Build of the site | Fails when the organisation uses the strict mode |
 
 ## 5. Releases and the files of the repository's root
 
@@ -336,8 +357,9 @@ not edit it: the kit keeps it up to date here.
 | Sent to | [Lyondon-Finest-Metro-Service/lyondon-finest-metro-service.github.io](https://github.com/Lyondon-Finest-Metro-Service/lyondon-finest-metro-service.github.io) |
 | Organisation secret | `ZURP_SITE_DISPATCH`, a token allowed to dispatch an event to that repository |
 | Sent at a release | Published, unpublished or deleted |
-| Sent at a push to `main` | When it changes a file of one of the paths below, those the site reads |
+| Sent at a push to `main` | When it changes a file of one of the paths below |
 | Paths | `hardware/**`, `LICEN[CS]E*`, `[Ll]icen[cs]e*`, `UNLICENSE*`, `[Uu]nlicense*`, `COPYING*`, `[Cc]opying*`, `README.md`, `.github/workflows/zurp-site.yml`, `.gitea/workflows/ci.yml` |
+| Not sent | When a push changes only another workflow, that of the check included (§ 8). The site reads it at its next deployment |
 
 | In a path, as in the `paths` of a workflow of GitHub Actions | Matches |
 |---|---|
@@ -354,10 +376,10 @@ At each build, the site compares each product repository with this kit.
 | `README.md` | Absent, without the header block of its product, or with that block edited |
 | `README.md` | Absent, without the footer block, or with that block edited |
 | `.github/workflows/zurp-site.yml` | Absent, or different from [`zurp-site.yml`](zurp-site.yml) |
-| `.gitea/workflows/ci.yml` | Absent, or without the line of [`member-check.yml`](member-check.yml) (§ 8) |
+| `.yml` and `.yaml` files of `.github/workflows/` and `.gitea/workflows/` | None holds the line of the check (§ 8) |
 
-The comparison is exact: a difference in a comment is a gap. To close a gap, paste the block or the
-step again, or copy the workflow again.
+The comparison is exact: a difference in a comment is a gap. Of the workflow of the check, only the line
+counts. To close a gap, paste the block or the step again, or copy the workflow again.
 
 | Place | Contents |
 |---|---|
@@ -370,38 +392,59 @@ The check of a member says, in the repository's own CI, what the build of the si
 repository. Each deployment of the site publishes it in [`check/`](check/), with the configuration of
 Lyondon-Finest-Metro-Service. It is not copied into the repository.
 
-1. In `.gitea/workflows/ci.yml`, choose a job that has checked the repository out and has `node`.
+| Project | Installation |
+|---|---|
+| On GitHub, the usual case | Copy [`zurp-check.yml`](zurp-check.yml) once, as is, to `.github/workflows/zurp-check.yml` |
+| With a CI already | Paste the step of [`member-check.yml`](member-check.yml) in it, once, as below |
+
+### The workflow
+
+| Element of [`zurp-check.yml`](zurp-check.yml) | Value |
+|---|---|
+| Runs at | Each push and each pull request |
+| Does | Checks the repository out, sets up Node 24, runs the line of the check |
+| Permission | `contents: read` |
+| Secret | None |
+
+### The step, in a CI the project already has
+
+1. In a workflow of `.github/workflows/` or `.gitea/workflows/`, choose a job that has checked the repository out and has `node` 24 or later.
 2. Paste the step of [`member-check.yml`](member-check.yml) once, under the `steps:` of that job:
 
 ```yaml
 # The check of Lyondon-Finest-Metro-Service — the step of readme-kit/member-check.yml of Lyondon-Finest-Metro-Service/.github, pasted ONCE in
-# .gitea/workflows/ci.yml, under the `steps:` of a job that has checked the repository out (it needs node).
+# a workflow of .github/workflows/ or .gitea/workflows/, under the `steps:` of a job that has checked
+# the repository out (it needs node).
 #
 # At each run, it fetches the check of a member (member-check.mjs) and the configuration of Lyondon-Finest-Metro-Service
 # (zurp-o-matic.yml) from https://raw.githubusercontent.com/Lyondon-Finest-Metro-Service/.github/HEAD/readme-kit/check/, where each deployment of https://lyondon-finest-metro-service.github.io/ publishes them,
 # then checks this repository as the build of the site reads it: the step fails when the check finds
 # an error, and passes otherwise. When they cannot be fetched, it warns that NO CHECK RAN, and passes.
 # A change of the rules reaches it within 5 minutes, with nothing to change here. Do not edit the
-# line: the build of the site looks for it, as is, in .gitea/workflows/ci.yml.
+# line: the build of the site looks for it, as is, in the workflows of the repository.
 - name: Check of Lyondon-Finest-Metro-Service
   run: |
     node --input-type=module -e 'import{mkdtempSync as m,writeFileSync as w}from"node:fs";import{tmpdir as t}from"node:os";import{join as j}from"node:path";import{spawnSync as s}from"node:child_process";const u="https://raw.githubusercontent.com/Lyondon-Finest-Metro-Service/.github/HEAD/readme-kit/check/",f=["member-check.mjs","zurp-o-matic.yml"],d=m(j(t(),"member-check-"));try{for(const n of f){const r=await fetch(u+n,{signal:AbortSignal.timeout(60000)});if(!r.ok)throw Error("HTTP "+r.status+" for "+u+n);w(j(d,n),Buffer.from(await r.arrayBuffer()))}}catch(e){console.log("::warning title=zurp-o-matic::NO CHECK RAN - the check of the organisation could not be fetched from "+u+" ("+(e.cause?.code??e.cause?.message??e.message)+") - this step passes without it");process.exit(0)}const g=process.env.GITHUB_REPOSITORY;process.exit(s(process.execPath,[j(d,f[0]),"--config",j(d,f[1]),...(g?["--repo",g.split("/").pop()]:[])],{stdio:"inherit"}).status??1)'
 ```
 
-The line of the step is the same for every product repository. Do not edit it: the build looks for it,
-as is (§ 7).
+### The line of the check
 
-At each run, the step does this:
+The line is the same in the workflow and in the step, and for every product repository. Do not edit it:
+the build looks for it, as is (§ 7). The workflow that holds it is directly in one of the two folders,
+not in a folder of them.
+
+At each run, the line does this:
 
 1. It fetches `member-check.mjs` and `zurp-o-matic.yml` from <https://raw.githubusercontent.com/Lyondon-Finest-Metro-Service/.github/HEAD/readme-kit/check/>, GitHub's raw files, never its API.
 2. It checks the sheet, the images it names, the manual, the natures and their requirements.
 3. It compares the repository with this kit, as published (§ 7).
 
-| Finding | Step | Log |
+| Finding | Step of CI | Log |
 |---|---|---|
 | Product the build would leave out of the catalog (§ 1) | Fails | Error, with the file and the field |
 | Any other fault of the sheet (§ 2) | Passes | Warning |
-| No poster, image of the sheet unreadable, or whose extension is not the format of its bytes (§ 3) | Passes | Warning |
+| No poster declared (§ 3) | Passes | Warning |
+| Image the sheet names absent, unreadable, or whose extension is not the format of its bytes (§ 3) | Passes | Warning |
 | File or image of the manual left out (§ 4) | Passes | Warning |
 | Natures: fault of the declaration, or requirement not met, at any status (§ 2) | Passes | Warning |
 | Gap with the kit (§ 7) | Passes | Warning, in the words of the site's report |

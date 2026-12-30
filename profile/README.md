@@ -12,11 +12,11 @@
 <table>
 <tr>
 <td width="112"><a href="https://github.com/Lyondon-Finest-Metro-Service/Main-courante"><img src="https://github.com/Lyondon-Finest-Metro-Service/Main-courante/raw/HEAD/hardware/poster.png" alt="Main courante" width="100"></a></td>
-<td><b><a href="https://github.com/Lyondon-Finest-Metro-Service/Main-courante">Main courante</a></b><br><sub><code>released</code> · <a href="https://github.com/Lyondon-Finest-Metro-Service/Main-courante/releases">v2.5.0</a></sub></td>
+<td width="528"><b><a href="https://github.com/Lyondon-Finest-Metro-Service/Main-courante">Main courante</a></b><br><sub><code>released</code> · <a href="https://github.com/Lyondon-Finest-Metro-Service/Main-courante/releases">v2.5.0</a></sub></td>
 </tr>
 <tr>
 <td width="112"><a href="https://github.com/Lyondon-Finest-Metro-Service/Derniere-rame"><img src="https://github.com/Lyondon-Finest-Metro-Service/Derniere-rame/raw/HEAD/hardware/poster.png" alt="Dernière rame" width="100"></a></td>
-<td><b><a href="https://github.com/Lyondon-Finest-Metro-Service/Derniere-rame">Dernière rame</a></b><br><sub><code>released</code> · <a href="https://github.com/Lyondon-Finest-Metro-Service/Derniere-rame/releases">v0.9.1</a></sub></td>
+<td width="528"><b><a href="https://github.com/Lyondon-Finest-Metro-Service/Derniere-rame">Dernière rame</a></b><br><sub><code>released</code> · <a href="https://github.com/Lyondon-Finest-Metro-Service/Derniere-rame/releases">v0.9.1</a></sub></td>
 </tr>
 </table>
 
@@ -24,8 +24,7 @@
 
 <table>
 <tr>
-<td width="112"></td>
-<td><b><a href="https://github.com/Lyondon-Finest-Metro-Service/Consigne">Consigne</a></b><br><sub><code>released</code> · <a href="https://github.com/Lyondon-Finest-Metro-Service/Consigne/releases">v1.2.0</a></sub></td>
+<td colspan="2" width="640"><b><a href="https://github.com/Lyondon-Finest-Metro-Service/Consigne">Consigne</a></b><br><sub><code>released</code> · <a href="https://github.com/Lyondon-Finest-Metro-Service/Consigne/releases">v1.2.0</a></sub></td>
 </tr>
 </table>
 
@@ -34,7 +33,7 @@
 <table>
 <tr>
 <td width="112"><a href="https://github.com/Lyondon-Finest-Metro-Service/Depot"><img src="https://github.com/Lyondon-Finest-Metro-Service/Depot/raw/HEAD/hardware/poster.png" alt="Dépôt" width="100"></a></td>
-<td><b><a href="https://github.com/Lyondon-Finest-Metro-Service/Depot">Dépôt</a></b><br><sub><code>works</code></sub></td>
+<td width="528"><b><a href="https://github.com/Lyondon-Finest-Metro-Service/Depot">Dépôt</a></b><br><sub><code>works</code></sub></td>
 </tr>
 </table>
 
@@ -43,7 +42,7 @@
 <table>
 <tr>
 <td width="112"><a href="https://github.com/Lyondon-Finest-Metro-Service/seedfault"><img src="https://github.com/Lyondon-Finest-Metro-Service/seedfault/raw/HEAD/hardware/seedfault.webp" alt="seedfault" width="100"></a></td>
-<td><b><a href="https://github.com/Lyondon-Finest-Metro-Service/seedfault">seedfault</a></b><br><sub><code>released</code> · <a href="https://github.com/Lyondon-Finest-Metro-Service/seedfault/releases">v1.0.0</a></sub></td>
+<td width="528"><b><a href="https://github.com/Lyondon-Finest-Metro-Service/seedfault">seedfault</a></b><br><sub><code>released</code> · <a href="https://github.com/Lyondon-Finest-Metro-Service/seedfault/releases">v1.0.0</a></sub></td>
 </tr>
 </table>
 

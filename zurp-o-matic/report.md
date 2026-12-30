@@ -2,9 +2,9 @@
 
 Source: GitHub (Lyondon-Finest-Metro-Service, authenticated) — 5 product(s) published, 0 skipped, 0 release(s) ignored, 5 with a manual, 0 manual problem(s), 0 with release artifacts, 0 publishing some, 0 part(s) left out and 0 notice(s) of the organisation.
 
-Problems: 0 unpublished (a product not published), 1 partial (a product published without one of its parts), 3 notice (nothing left out).
+Problems: 0 unpublished (a product not published), 0 partial (a product published without one of its parts), 5 notice (nothing left out).
 
-Comparison: with the snapshot published (Lyondon-Finest-Metro-Service/.github, zurp-o-matic/snapshot.json), 5 product(s) — 0 problem(s).
+Comparison: impossible with the snapshot published (Lyondon-Finest-Metro-Service/.github, zurp-o-matic/snapshot.json) — nothing compared, the reason in the problems.
 
 | Product | Slug | Origin | Source link | Artifacts | Manual |
 | --- | --- | --- | --- | --- | --- |
@@ -14,7 +14,7 @@ Comparison: with the snapshot published (Lyondon-Finest-Metro-Service/.github, z
 | Dépôt | `depot` | repository Depot | https://github.com/Lyondon-Finest-Metro-Service/Depot | no release artifact | manual overview en/fr |
 | seedfault | `seedfault` | repository seedfault | https://github.com/Lyondon-Finest-Metro-Service/seedfault | no release artifact | manual assembly en/fr, overview en/fr, setup en/fr, usage en/fr |
 
-### Products without a poster (the product is published without one)
+### Products that declare no poster, optional (the product is published without one)
 
 - repository Consigne (hardware/product.yml): field `poster`: none declared — the product is published without a poster
 
@@ -24,15 +24,15 @@ Comparison: with the snapshot published (Lyondon-Finest-Metro-Service/.github, z
 - repository seedfault (hardware/product.yml): field `measurements`: unknown field — ignored, the product is published without it
 - repository seedfault (hardware/product.yml): field `fileStatus`: unknown field — ignored, the product is published without it
 
+### Comparison with the last deployment impossible
+
+- the snapshot published (Lyondon-Finest-Metro-Service/.github, zurp-o-matic/snapshot.json): a catalog snapshot of contract 14, this engine compares contract 15 only — comparison impossible, nothing compared
+
 ## Members against the README kit
 
-5 member(s) checked against the README kit — the header and the footer blocks of their README.md, their signal workflow against readme-kit/zurp-site.yml, and their CI for the line of the check of readme-kit/member-check.yml: 5 notice(s), nothing left out of the publication.
+5 member(s) checked against the README kit — the header and the footer blocks of their README.md, their signal workflow against readme-kit/zurp-site.yml, and their CI for the line of the check of readme-kit/member-check.yml: 1 notice(s), nothing left out of the publication.
 
 ### Members out of step with the README kit (the product is published)
 
-- repository Consigne: no .gitea/workflows/ci.yml — the check of the organisation does not run in its CI; paste the line of readme-kit/member-check.yml of the README kit in it, once, as is
-- repository Depot: no .gitea/workflows/ci.yml — the check of the organisation does not run in its CI; paste the line of readme-kit/member-check.yml of the README kit in it, once, as is
-- repository Derniere-rame: no .gitea/workflows/ci.yml — the check of the organisation does not run in its CI; paste the line of readme-kit/member-check.yml of the README kit in it, once, as is
-- repository Main-courante: no .gitea/workflows/ci.yml — the check of the organisation does not run in its CI; paste the line of readme-kit/member-check.yml of the README kit in it, once, as is
-- repository seedfault: no .gitea/workflows/ci.yml — the check of the organisation does not run in its CI; paste the line of readme-kit/member-check.yml of the README kit in it, once, as is
+- repository seedfault: the line of the check of the organisation is not found in the .yml and .yaml files of .github/workflows/ and .gitea/workflows/ — copy readme-kit/zurp-check.yml of the README kit to .github/workflows/zurp-check.yml, as is, or, in a project that has a CI, paste the step of readme-kit/member-check.yml in it
 

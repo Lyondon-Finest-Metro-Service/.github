@@ -1,5 +1,5 @@
 {
-  "contract": 14,
+  "contract": 15,
   "source": "github",
   "org": "Lyondon-Finest-Metro-Service",
   "read": "GitHub (Lyondon-Finest-Metro-Service, authenticated)",
@@ -468,8 +468,8 @@
   ],
   "problems": [
     {
-      "kind": "poster-left-out",
-      "severity": "partial",
+      "kind": "poster-undeclared",
+      "severity": "notice",
       "repo": "Consigne",
       "release": null,
       "file": "hardware/product.yml",
@@ -502,12 +502,21 @@
       "file": "hardware/product.yml",
       "field": "fileStatus",
       "message": "repository seedfault (hardware/product.yml): field `fileStatus`: unknown field — ignored, the product is published without it"
+    },
+    {
+      "kind": "comparison-impossible",
+      "severity": "notice",
+      "repo": ".github",
+      "release": null,
+      "file": "zurp-o-matic/snapshot.json",
+      "field": null,
+      "message": "the snapshot published (Lyondon-Finest-Metro-Service/.github, zurp-o-matic/snapshot.json): a catalog snapshot of contract 14, this engine compares contract 15 only — comparison impossible, nothing compared"
     }
   ],
   "comparison": {
     "repo": "Lyondon-Finest-Metro-Service/.github",
     "file": "zurp-o-matic/snapshot.json",
-    "state": "compared",
-    "products": 5
+    "state": "impossible",
+    "products": null
   }
 }
