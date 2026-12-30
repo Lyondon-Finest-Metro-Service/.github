@@ -4,7 +4,7 @@ Source: GitHub (Lyondon-Finest-Metro-Service, authenticated) — 1 product(s) pu
 
 Problems: 0 unpublished (a product not published), 0 partial (a product published without one of its parts), 6 notice (nothing left out).
 
-Comparison: no snapshot published (Lyondon-Finest-Metro-Service/.github, zurp-o-matic/snapshot.json) — a first publication, nothing compared.
+Comparison: with the snapshot published (Lyondon-Finest-Metro-Service/.github, zurp-o-matic/snapshot.json), 1 product(s) — 0 problem(s).
 
 | Product | Slug | Origin | Source link | Artifacts | Manual |
 | --- | --- | --- | --- | --- | --- |
