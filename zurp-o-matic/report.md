@@ -9,7 +9,7 @@ Comparison: with the snapshot published (Lyondon-Finest-Metro-Service/.github, z
 | Product | Slug | Origin | Source link | Artifacts | Manual |
 | --- | --- | --- | --- | --- | --- |
 | Main courante | `main-courante` | repository Main-courante | https://github.com/Lyondon-Finest-Metro-Service/Main-courante | no release artifact | manual overview en/fr, setup en/fr, usage en/fr |
-| Dernière rame | `derniere-rame` | repository Derniere-rame | https://github.com/Lyondon-Finest-Metro-Service/Derniere-rame | no release artifact | manual usage fr |
+| Dernière rame | `derniere-rame` | repository Derniere-rame | https://github.com/Lyondon-Finest-Metro-Service/Derniere-rame | no release artifact | manual usage en/fr |
 | Consigne | `consigne` | repository Consigne | https://github.com/Lyondon-Finest-Metro-Service/Consigne | no release artifact | manual assembly en/fr, overview en/fr |
 | Dépôt | `depot` | repository Depot | https://github.com/Lyondon-Finest-Metro-Service/Depot | no release artifact | manual overview en/fr |
 | seedfault | `seedfault` | repository seedfault | https://github.com/Lyondon-Finest-Metro-Service/seedfault | no release artifact | manual assembly en/fr, overview en/fr, setup en/fr, usage en/fr |

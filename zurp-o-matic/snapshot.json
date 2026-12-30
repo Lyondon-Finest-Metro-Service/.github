@@ -16,7 +16,7 @@
       ],
       "tagline": {
         "fr": "Des casiers automatiques, un code, aucune question.",
-        "en": "Automatic lockers, one code, no questions."
+        "en": "Self-service lockers, one code, no questions."
       },
       "description": {
         "fr": [
@@ -24,8 +24,8 @@
           "Passé soixante-douze heures, le contenu rejoint les objets trouvés."
         ],
         "en": [
-          "Twelve lockers, one keypad, one lock per door. Travellers drop their things, get a code, and leave with free hands.",
-          "After seventy-two hours, the contents join the lost property."
+          "Twelve lockers, one keypad, one lock per door. Travellers drop their things, get a code, and leave with their hands free.",
+          "After seventy-two hours, the contents go to lost property."
         ]
       },
       "category": {
@@ -51,7 +51,7 @@
               {
                 "lang": "en",
                 "file": "hardware/manual/assembly.en.md",
-                "markdown": "1. Fix the rail to the wall, 1.80 m above the floor.\n2. Hang the three columns, the widest in the middle.\n3. Wire each lock to the terminal block, in the order of the doors.\n4. Close every door before switching the power on.\n",
+                "markdown": "1. Fix the rail to the wall, 1.80 m above the floor.\n2. Hang the three columns, the widest in the middle.\n3. Wire each lock to the terminal block, in the order of the doors.\n4. Close every door before switching on the power.\n",
                 "images": []
               },
               {
@@ -68,7 +68,7 @@
               {
                 "lang": "en",
                 "file": "hardware/manual/overview.en.md",
-                "markdown": "## The unit\n\n| Item | Value |\n|---|---|\n| Lockers | 12, in three sizes |\n| Supply | 24 V, 3 A |\n| Opening without power | Service key |\n\n## Lost property, week 51\n\n- 4 umbrellas\n- 1 gold lighter\n- 1 empty folder\n- 11 gloves, all left\n",
+                "markdown": "## The unit\n\n| Item | Value |\n|---|---|\n| Lockers | 12, in three sizes |\n| Power supply | 24 V, 3 A |\n| Opening without power | Service key |\n\n## Lost property, week 51\n\n- 4 umbrellas\n- 1 gold lighter\n- 1 empty folder\n- 11 gloves, all left-handed\n",
                 "images": []
               },
               {
@@ -105,8 +105,8 @@
           "En travaux. Le plan est juste, le compte des rames ne l'est pas encore."
         ],
         "en": [
-          "The map of the stabling tracks, with the position of each train and its next departure.",
-          "Under construction. The map is right, the number of trains is not yet."
+          "The map of the stabling sidings, with each train's position and next departure.",
+          "Under construction. The map is right. The train count is not, yet."
         ]
       },
       "category": {
@@ -133,7 +133,7 @@
               {
                 "lang": "en",
                 "file": "hardware/manual/overview.en.md",
-                "markdown": "## State of the works\n\n- The tracks are surveyed.\n- The position of the trains is read every ten seconds.\n- The count gives nine trains. The register gives eight.\n",
+                "markdown": "## Progress of the works\n\n- The track layout has been surveyed.\n- The position of the trains is read every ten seconds.\n- The count finds nine trains. The register lists eight.\n",
                 "images": []
               },
               {
@@ -161,18 +161,24 @@
         "software"
       ],
       "tagline": {
-        "fr": "L'heure du dernier départ, correspondances comprises."
+        "fr": "L'heure du dernier départ, correspondances comprises.",
+        "en": "The time of the last departure, connections included."
       },
       "description": {
         "fr": [
           "Donner une station d'arrivée, recevoir l'heure à laquelle il faut être sur le quai. Pas une minute de plus."
+        ],
+        "en": [
+          "Give a destination station, get the time you need to be on the platform. Not a minute later."
         ]
       },
       "category": {
-        "fr": "Calcul d'horaires"
+        "fr": "Calcul d'horaires",
+        "en": "Timetable calculator"
       },
       "posterAlt": {
-        "fr": "Une seule fenêtre allumée dans une rame, la nuit."
+        "fr": "Une seule fenêtre allumée dans une rame, la nuit.",
+        "en": "A single lit window on a train, at night."
       },
       "repo": "https://github.com/Lyondon-Finest-Metro-Service/Derniere-rame",
       "release": {
@@ -190,6 +196,12 @@
           {
             "id": "usage",
             "files": [
+              {
+                "lang": "en",
+                "file": "hardware/manual/usage.en.md",
+                "markdown": "```sh\nderniere-rame --vers \"Vieux-Pont\"\n```\n\nThe answer fits on one line:\n\n```\nTerminus, platform 1, 00:20. One change.\n```\n",
+                "images": []
+              },
               {
                 "lang": "fr",
                 "file": "hardware/manual/usage.fr.md",
@@ -216,7 +228,7 @@
       ],
       "tagline": {
         "fr": "Le journal d'exploitation du réseau, tenu à la minute.",
-        "en": "The operations log of the network, kept to the minute."
+        "en": "The network's operations log, kept to the minute."
       },
       "description": {
         "fr": [
@@ -224,8 +236,8 @@
           "Une ligne écrite ne s'efface pas. Elle se corrige par une autre ligne."
         ],
         "en": [
-          "Every post writes in the same log. One line per event, with the time, the place and the name of the officer.",
-          "A line once written is never erased. It is corrected by another line."
+          "Every post writes to the same log. One line per event, with the time, the place and the name of the staff member.",
+          "Once written, a line is never erased. It is corrected by another line."
         ]
       },
       "category": {
@@ -255,7 +267,7 @@
               {
                 "lang": "en",
                 "file": "hardware/manual/overview.en.md",
-                "markdown": "Main courante replaces the notebook of the control room. It runs on one server and is read from any post of the network.\n\n## What it records\n\n| Field | Contents |\n|---|---|\n| Time | Set by the server, never by the officer |\n| Place | Station, platform or train |\n| Fact | One sentence |\n| Follow-up | Empty, or the number of the line that corrects it |\n\n## Extract\n\n```\n23:41  Terreaux      platform 2   Escalator back in service.\n23:58  Vieux-Pont    entrance B   Door found open. Closed.\n00:20  Terminus      platform 1   Last train departed.\n00:21  Terminus      platform 1   Nothing to report.\n00:47  Terminus      platform 1   A train passed.\n00:48  Terminus      platform 1   Nothing to report.\n```\n\nTo install it, see [Setup](setup.en.md).\n",
+                "markdown": "Main courante replaces the control room logbook. It runs on one server and can be read from any post on the network.\n\n## What it records\n\n| Field | Contents |\n|---|---|\n| Time | Set by the server, never by staff |\n| Place | Station, platform or train |\n| Fact | One sentence |\n| Follow-up | Empty, or the number of the line that corrects it |\n\n## Extract\n\n```\n23:41  Terreaux      platform 2   Escalator back in service.\n23:58  Vieux-Pont    entrance B   Door found open. Closed.\n00:20  Terminus      platform 1   Last train departed.\n00:21  Terminus      platform 1   Nothing to report.\n00:47  Terminus      platform 1   A train passed.\n00:48  Terminus      platform 1   Nothing to report.\n```\n\nTo install it, see [Setup](setup.en.md).\n",
                 "images": []
               },
               {
@@ -272,7 +284,7 @@
               {
                 "lang": "en",
                 "file": "hardware/manual/setup.en.md",
-                "markdown": "## Start the server\n\n1. Copy `main-courante.toml` next to the program.\n2. Name each post.\n3. Run `main-courante serve`.\n\n## Add an officer\n\n```sh\nmain-courante agent add --poste terminus\n```\n\nThe officer picks a code at the first shift.\n",
+                "markdown": "## Start the server\n\n1. Copy `main-courante.toml` next to the program.\n2. Name each post.\n3. Run `main-courante serve`.\n\n## Add a staff member\n\n```sh\nmain-courante agent add --poste terminus\n```\n\nStaff members choose their own code on their first shift.\n",
                 "images": []
               },
               {
@@ -289,7 +301,7 @@
               {
                 "lang": "en",
                 "file": "hardware/manual/usage.en.md",
-                "markdown": "## Write a line\n\nType the fact, confirm. The time and the name are already there.\n\n## Search\n\nThe search covers the time, the place and the text. It returns every line, the corrected ones included.\n",
+                "markdown": "## Write a line\n\nType the fact and confirm. The time and the name are already there.\n\n## Search\n\nThe search covers the time, the place and the text. It returns every line, including those that have been corrected.\n",
                 "images": []
               },
               {
