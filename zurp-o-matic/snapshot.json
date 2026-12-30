@@ -5,6 +5,309 @@
   "read": "GitHub (Lyondon-Finest-Metro-Service, authenticated)",
   "products": [
     {
+      "slug": "consigne",
+      "origin": "repository Consigne",
+      "name": "Consigne",
+      "section": "Stations",
+      "status": "released",
+      "kinds": [
+        "hardware",
+        "firmware"
+      ],
+      "tagline": {
+        "fr": "Des casiers automatiques, un code, aucune question.",
+        "en": "Automatic lockers, one code, no questions."
+      },
+      "description": {
+        "fr": [
+          "Douze casiers, un clavier et une serrure par porte. Le voyageur dépose, reçoit un code, et repart les mains libres.",
+          "Passé soixante-douze heures, le contenu rejoint les objets trouvés."
+        ],
+        "en": [
+          "Twelve lockers, one keypad, one lock per door. Travellers drop their things, get a code, and leave with free hands.",
+          "After seventy-two hours, the contents join the lost property."
+        ]
+      },
+      "category": {
+        "fr": "Casiers de station",
+        "en": "Station lockers"
+      },
+      "repo": "https://github.com/Lyondon-Finest-Metro-Service/Consigne",
+      "release": {
+        "tag": "v1.2.0",
+        "publishedAt": "2026-12-30T12:42:14.000Z"
+      },
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
+      "artifacts": null,
+      "repoFiles": {},
+      "manual": {
+        "tabs": [
+          {
+            "id": "assembly",
+            "files": [
+              {
+                "lang": "en",
+                "file": "hardware/manual/assembly.en.md",
+                "markdown": "1. Fix the rail to the wall, 1.80 m above the floor.\n2. Hang the three columns, the widest in the middle.\n3. Wire each lock to the terminal block, in the order of the doors.\n4. Close every door before switching the power on.\n",
+                "images": []
+              },
+              {
+                "lang": "fr",
+                "file": "hardware/manual/assembly.fr.md",
+                "markdown": "1. Fixer le rail au mur, à 1,80 m du sol.\n2. Accrocher les trois colonnes, la plus large au centre.\n3. Raccorder chaque serrure au bornier, dans l'ordre des portes.\n4. Fermer toutes les portes avant la mise sous tension.\n",
+                "images": []
+              }
+            ]
+          },
+          {
+            "id": "overview",
+            "files": [
+              {
+                "lang": "en",
+                "file": "hardware/manual/overview.en.md",
+                "markdown": "## The unit\n\n| Item | Value |\n|---|---|\n| Lockers | 12, in three sizes |\n| Supply | 24 V, 3 A |\n| Opening without power | Service key |\n\n## Lost property, week 51\n\n- 4 umbrellas\n- 1 gold lighter\n- 1 empty folder\n- 11 gloves, all left\n",
+                "images": []
+              },
+              {
+                "lang": "fr",
+                "file": "hardware/manual/overview.fr.md",
+                "markdown": "## Le meuble\n\n| Élément | Valeur |\n|---|---|\n| Casiers | 12, en trois tailles |\n| Alimentation | 24 V, 3 A |\n| Ouverture sans courant | Clé de service |\n\n## Objets trouvés, semaine 51\n\n- 4 parapluies\n- 1 briquet doré\n- 1 dossier vide\n- 11 gants, tous gauches\n",
+                "images": []
+              }
+            ]
+          }
+        ],
+        "images": []
+      },
+      "posterPath": null,
+      "posterFile": null,
+      "readmeImagePath": null
+    },
+    {
+      "slug": "depot",
+      "origin": "repository Depot",
+      "name": "Dépôt",
+      "section": "Matériel roulant",
+      "status": "works",
+      "kinds": [
+        "software"
+      ],
+      "tagline": {
+        "fr": "Où dort chaque rame, et depuis quand.",
+        "en": "Where each train sleeps, and since when."
+      },
+      "description": {
+        "fr": [
+          "Le plan des voies de garage, avec la position de chaque rame et sa prochaine sortie.",
+          "En travaux. Le plan est juste, le compte des rames ne l'est pas encore."
+        ],
+        "en": [
+          "The map of the stabling tracks, with the position of each train and its next departure.",
+          "Under construction. The map is right, the number of trains is not yet."
+        ]
+      },
+      "category": {
+        "fr": "Suivi du garage",
+        "en": "Stabling tracker"
+      },
+      "posterAlt": {
+        "fr": "Un faisceau de voies s'ouvre en éventail vers la droite.",
+        "en": "A fan of tracks opens to the right."
+      },
+      "repo": "https://github.com/Lyondon-Finest-Metro-Service/Depot",
+      "release": null,
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
+      "artifacts": null,
+      "repoFiles": {},
+      "manual": {
+        "tabs": [
+          {
+            "id": "overview",
+            "files": [
+              {
+                "lang": "en",
+                "file": "hardware/manual/overview.en.md",
+                "markdown": "## State of the works\n\n- The tracks are surveyed.\n- The position of the trains is read every ten seconds.\n- The count gives nine trains. The register gives eight.\n",
+                "images": []
+              },
+              {
+                "lang": "fr",
+                "file": "hardware/manual/overview.fr.md",
+                "markdown": "## État des travaux\n\n- Le plan des voies est relevé.\n- La position des rames est lue toutes les dix secondes.\n- L'inventaire donne neuf rames. Le registre en donne huit.\n",
+                "images": []
+              }
+            ]
+          }
+        ],
+        "images": []
+      },
+      "posterPath": "hardware/poster.png",
+      "posterFile": "depot.png",
+      "readmeImagePath": null
+    },
+    {
+      "slug": "derniere-rame",
+      "origin": "repository Derniere-rame",
+      "name": "Dernière rame",
+      "section": "Exploitation",
+      "status": "released",
+      "kinds": [
+        "software"
+      ],
+      "tagline": {
+        "fr": "L'heure du dernier départ, correspondances comprises."
+      },
+      "description": {
+        "fr": [
+          "Donner une station d'arrivée, recevoir l'heure à laquelle il faut être sur le quai. Pas une minute de plus."
+        ]
+      },
+      "category": {
+        "fr": "Calcul d'horaires"
+      },
+      "posterAlt": {
+        "fr": "Une seule fenêtre allumée dans une rame, la nuit."
+      },
+      "repo": "https://github.com/Lyondon-Finest-Metro-Service/Derniere-rame",
+      "release": {
+        "tag": "v0.9.1",
+        "publishedAt": "2026-12-30T12:42:13.000Z"
+      },
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
+      "artifacts": null,
+      "repoFiles": {},
+      "manual": {
+        "tabs": [
+          {
+            "id": "usage",
+            "files": [
+              {
+                "lang": "fr",
+                "file": "hardware/manual/usage.fr.md",
+                "markdown": "```sh\nderniere-rame --vers \"Vieux-Pont\"\n```\n\nLa réponse tient en une ligne :\n\n```\nTerminus, quai 1, 00:20. Une correspondance.\n```\n",
+                "images": []
+              }
+            ]
+          }
+        ],
+        "images": []
+      },
+      "posterPath": "hardware/poster.png",
+      "posterFile": "derniere-rame.png",
+      "readmeImagePath": null
+    },
+    {
+      "slug": "main-courante",
+      "origin": "repository Main-courante",
+      "name": "Main courante",
+      "section": "Exploitation",
+      "status": "released",
+      "kinds": [
+        "software"
+      ],
+      "tagline": {
+        "fr": "Le journal d'exploitation du réseau, tenu à la minute.",
+        "en": "The operations log of the network, kept to the minute."
+      },
+      "description": {
+        "fr": [
+          "Chaque poste écrit dans le même journal. Une ligne par événement, avec l'heure, le lieu et le nom de l'agent.",
+          "Une ligne écrite ne s'efface pas. Elle se corrige par une autre ligne."
+        ],
+        "en": [
+          "Every post writes in the same log. One line per event, with the time, the place and the name of the officer.",
+          "A line once written is never erased. It is corrected by another line."
+        ]
+      },
+      "category": {
+        "fr": "Journal d'exploitation",
+        "en": "Operations log"
+      },
+      "posterAlt": {
+        "fr": "Une main courante jaune descend un escalier bleu.",
+        "en": "A yellow handrail runs down a blue staircase."
+      },
+      "repo": "https://github.com/Lyondon-Finest-Metro-Service/Main-courante",
+      "release": {
+        "tag": "v2.5.0",
+        "publishedAt": "2026-12-30T12:42:15.000Z"
+      },
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
+      "artifacts": null,
+      "repoFiles": {},
+      "manual": {
+        "tabs": [
+          {
+            "id": "overview",
+            "files": [
+              {
+                "lang": "en",
+                "file": "hardware/manual/overview.en.md",
+                "markdown": "Main courante replaces the notebook of the control room. It runs on one server and is read from any post of the network.\n\n## What it records\n\n| Field | Contents |\n|---|---|\n| Time | Set by the server, never by the officer |\n| Place | Station, platform or train |\n| Fact | One sentence |\n| Follow-up | Empty, or the number of the line that corrects it |\n\n## Extract\n\n```\n23:41  Terreaux      platform 2   Escalator back in service.\n23:58  Vieux-Pont    entrance B   Door found open. Closed.\n00:20  Terminus      platform 1   Last train departed.\n00:21  Terminus      platform 1   Nothing to report.\n00:47  Terminus      platform 1   A train passed.\n00:48  Terminus      platform 1   Nothing to report.\n```\n\nTo install it, see [Setup](setup.en.md).\n",
+                "images": []
+              },
+              {
+                "lang": "fr",
+                "file": "hardware/manual/overview.fr.md",
+                "markdown": "Main courante remplace le cahier du poste de contrôle. Elle tient sur un serveur et se consulte depuis n'importe quel poste du réseau.\n\n## Ce qu'elle enregistre\n\n| Champ | Contenu |\n|---|---|\n| Heure | Posée par le serveur, jamais par l'agent |\n| Lieu | Station, quai ou rame |\n| Fait | Une phrase |\n| Suite | Vide, ou le numéro de la ligne qui corrige |\n\n## Extrait\n\n```\n23:41  Terreaux      quai 2     Escalier mécanique remis en marche.\n23:58  Vieux-Pont    accès B    Porte trouvée ouverte. Refermée.\n00:20  Terminus      quai 1     Départ de la dernière rame.\n00:21  Terminus      quai 1     Rien à signaler.\n00:47  Terminus      quai 1     Passage d'une rame.\n00:48  Terminus      quai 1     Rien à signaler.\n```\n\nPour l'installer, voir [Mise en service](setup.fr.md).\n",
+                "images": []
+              }
+            ]
+          },
+          {
+            "id": "setup",
+            "files": [
+              {
+                "lang": "en",
+                "file": "hardware/manual/setup.en.md",
+                "markdown": "## Start the server\n\n1. Copy `main-courante.toml` next to the program.\n2. Name each post.\n3. Run `main-courante serve`.\n\n## Add an officer\n\n```sh\nmain-courante agent add --poste terminus\n```\n\nThe officer picks a code at the first shift.\n",
+                "images": []
+              },
+              {
+                "lang": "fr",
+                "file": "hardware/manual/setup.fr.md",
+                "markdown": "## Démarrer le serveur\n\n1. Copier `main-courante.toml` à côté du programme.\n2. Donner un nom à chaque poste.\n3. Lancer `main-courante serve`.\n\n## Ajouter un agent\n\n```sh\nmain-courante agent add --poste terminus\n```\n\nL'agent choisit son code au premier passage.\n",
+                "images": []
+              }
+            ]
+          },
+          {
+            "id": "usage",
+            "files": [
+              {
+                "lang": "en",
+                "file": "hardware/manual/usage.en.md",
+                "markdown": "## Write a line\n\nType the fact, confirm. The time and the name are already there.\n\n## Search\n\nThe search covers the time, the place and the text. It returns every line, the corrected ones included.\n",
+                "images": []
+              },
+              {
+                "lang": "fr",
+                "file": "hardware/manual/usage.fr.md",
+                "markdown": "## Écrire une ligne\n\nTaper le fait, valider. L'heure et le nom sont déjà là.\n\n## Chercher\n\nLa recherche porte sur l'heure, le lieu et le texte. Elle rend toutes les lignes, y compris celles qui ont été corrigées.\n",
+                "images": []
+              }
+            ]
+          }
+        ],
+        "images": []
+      },
+      "posterPath": "hardware/poster.png",
+      "posterFile": "main-courante.png",
+      "readmeImagePath": null
+    },
+    {
       "slug": "seedfault",
       "origin": "repository seedfault",
       "name": "seedfault",
@@ -149,6 +452,15 @@
     }
   ],
   "problems": [
+    {
+      "kind": "poster-left-out",
+      "severity": "partial",
+      "repo": "Consigne",
+      "release": null,
+      "file": "hardware/product.yml",
+      "field": "poster",
+      "message": "repository Consigne (hardware/product.yml): field `poster`: none declared — the product is published without a poster"
+    },
     {
       "kind": "sheet-field-ignored",
       "severity": "notice",
