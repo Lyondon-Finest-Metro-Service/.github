@@ -1,10 +1,10 @@
 ## Catalog of this build
 
-Source: GitHub (Lyondon-Finest-Metro-Service, authenticated) — 5 product(s) published, 0 skipped, 0 release(s) ignored, 5 with a manual, 0 manual problem(s), 0 with release artifacts, 0 publishing some, 0 part(s) left out and 0 notice(s) of the organisation.
+Source: GitHub (Lyondon-Finest-Metro-Service, authenticated) — 4 product(s) published, 0 skipped, 0 release(s) ignored, 4 with a manual, 0 manual problem(s), 0 with release artifacts, 0 publishing some, 0 part(s) left out and 0 notice(s) of the organisation.
 
-Problems: 0 unpublished (a product not published), 0 partial (a product published without one of its parts), 4 notice (nothing left out).
+Problems: 1 unpublished (a product not published), 0 partial (a product published without one of its parts), 1 notice (nothing left out).
 
-Comparison: with the snapshot published (Lyondon-Finest-Metro-Service/.github, zurp-o-matic/snapshot.json), 5 product(s) — 0 problem(s).
+Comparison: with the snapshot published (Lyondon-Finest-Metro-Service/.github, zurp-o-matic/snapshot.json), 5 product(s) — 1 problem(s).
 
 | Product | Slug | Origin | Source link | Artifacts | Manual |
 | --- | --- | --- | --- | --- | --- |
@@ -12,23 +12,12 @@ Comparison: with the snapshot published (Lyondon-Finest-Metro-Service/.github, z
 | Dernière rame | `derniere-rame` | repository Derniere-rame | https://github.com/Lyondon-Finest-Metro-Service/Derniere-rame | no release artifact | manual usage en/fr |
 | Consigne | `consigne` | repository Consigne | https://github.com/Lyondon-Finest-Metro-Service/Consigne | no release artifact | manual assembly en/fr, overview en/fr |
 | Dépôt | `depot` | repository Depot | https://github.com/Lyondon-Finest-Metro-Service/Depot | no release artifact | manual overview en/fr |
-| seedfault | `seedfault` | repository seedfault | https://github.com/Lyondon-Finest-Metro-Service/seedfault | no release artifact | manual assembly en/fr, overview en/fr, setup en/fr, usage en/fr |
 
 ### Products that declare no poster, optional (the product is published without one)
 
 - repository Consigne (hardware/product.yml): field `poster`: none declared — the product is published without a poster
 
-### Fields of a sheet ignored, unknown or deduced (the product is published)
+### Products gone since the last deployment (not published)
 
-- repository seedfault (hardware/product.yml): field `accent`: unknown field — ignored, the product is published without it
-- repository seedfault (hardware/product.yml): field `measurements`: unknown field — ignored, the product is published without it
-- repository seedfault (hardware/product.yml): field `fileStatus`: unknown field — ignored, the product is published without it
-
-## Members against the README kit
-
-5 member(s) checked against the README kit — the header and the footer blocks of their README.md, their signal workflow against readme-kit/zurp-site.yml, and their CI for the line of the check of readme-kit/member-check.yml: 1 notice(s), nothing left out of the publication.
-
-### Members out of step with the README kit (the product is published)
-
-- repository seedfault: the line of the check of the organisation is not found in the .yml and .yaml files of .github/workflows/ and .gitea/workflows/ — copy readme-kit/zurp-check.yml of the README kit to .github/workflows/zurp-check.yml, as is, or, in a project that has a CI, paste the step of readme-kit/member-check.yml in it
+- product seedfault: published by the last deployment (Lyondon-Finest-Metro-Service/.github, zurp-o-matic/snapshot.json), not in this catalog — no member repository holds it any more (removed, renamed, made private, or its sheet deleted)
 

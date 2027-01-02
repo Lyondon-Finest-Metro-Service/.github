@@ -330,7 +330,6 @@ only addresses whose content is kept up to date elsewhere.
 | Dernière rame | [`repos/derniere-rame.md`](repos/derniere-rame.md) |
 | Consigne | [`repos/consigne.md`](repos/consigne.md) |
 | Dépôt | [`repos/depot.md`](repos/depot.md) |
-| seedfault | [`repos/seedfault.md`](repos/seedfault.md) |
 
 The footer, the same for every product:
 
