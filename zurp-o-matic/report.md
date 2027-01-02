@@ -2,9 +2,9 @@
 
 Source: GitHub (Lyondon-Finest-Metro-Service, authenticated) — 5 product(s) published, 0 skipped, 0 release(s) ignored, 5 with a manual, 0 manual problem(s), 0 with release artifacts, 0 publishing some, 0 part(s) left out and 0 notice(s) of the organisation.
 
-Problems: 0 unpublished (a product not published), 0 partial (a product published without one of its parts), 5 notice (nothing left out).
+Problems: 0 unpublished (a product not published), 0 partial (a product published without one of its parts), 4 notice (nothing left out).
 
-Comparison: impossible with the snapshot published (Lyondon-Finest-Metro-Service/.github, zurp-o-matic/snapshot.json) — nothing compared, the reason in the problems.
+Comparison: with the snapshot published (Lyondon-Finest-Metro-Service/.github, zurp-o-matic/snapshot.json), 5 product(s) — 0 problem(s).
 
 | Product | Slug | Origin | Source link | Artifacts | Manual |
 | --- | --- | --- | --- | --- | --- |
@@ -23,10 +23,6 @@ Comparison: impossible with the snapshot published (Lyondon-Finest-Metro-Service
 - repository seedfault (hardware/product.yml): field `accent`: unknown field — ignored, the product is published without it
 - repository seedfault (hardware/product.yml): field `measurements`: unknown field — ignored, the product is published without it
 - repository seedfault (hardware/product.yml): field `fileStatus`: unknown field — ignored, the product is published without it
-
-### Comparison with the last deployment impossible
-
-- the snapshot published (Lyondon-Finest-Metro-Service/.github, zurp-o-matic/snapshot.json): a catalog snapshot of contract 15, this engine compares contract 16 only — comparison impossible, nothing compared
 
 ## Members against the README kit
 
