@@ -48,7 +48,7 @@ Demonstration network of [zurp-o-matic](https://github.com/zUrp-Embedded/zUrp-O-
 <table>
 <tr>
 <td width="112"><a href="https://github.com/Lyondon-Finest-Metro-Service/seedfault"><img src="https://github.com/Lyondon-Finest-Metro-Service/seedfault/raw/HEAD/hardware/seedfault-icon.webp" alt="seedfault" width="100"></a></td>
-<td width="528"><b><a href="https://github.com/Lyondon-Finest-Metro-Service/seedfault">seedfault</a></b><br>An automatic wild strawberry planter, for clearings that deserve better than a beaver. / Un planteur automatique de fraises des bois, pour les clairières qui méritent mieux qu'un castor.<br><sub><code>released</code> · <a href="https://github.com/Lyondon-Finest-Metro-Service/seedfault/releases">v1.0.2</a></sub></td>
+<td width="528"><b><a href="https://github.com/Lyondon-Finest-Metro-Service/seedfault">seedfault</a></b><br>An automatic wild strawberry planter, for clearings that deserve better than a beaver. / Un planteur automatique de fraises des bois, pour les clairières qui méritent mieux qu'un castor.<br><sub><code>released</code></sub></td>
 </tr>
 </table>
 
