@@ -26,6 +26,9 @@ status:
 # readmeImage — optional; text: the image the header of its README shows in place of the poster, by its path in `hardware/`, a file of one of the formats of the poster.
 # readmeImage:
 
+# icon — optional; text: the image the organisation README shows in its table of projects in place of the poster, by its path in `hardware/`, a file of one of the formats of the poster.
+# icon:
+
 # kinds — optional; list of text: the natures of the project, each one of `hardware`, `firmware`, `software`, `web`, `custom` — an empty list declares none.
 # kinds:
 

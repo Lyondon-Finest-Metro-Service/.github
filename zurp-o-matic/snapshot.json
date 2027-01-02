@@ -1,5 +1,5 @@
 {
-  "contract": 15,
+  "contract": 16,
   "source": "github",
   "org": "Lyondon-Finest-Metro-Service",
   "read": "GitHub (Lyondon-Finest-Metro-Service, authenticated)",
@@ -84,7 +84,9 @@
       },
       "posterPath": null,
       "posterFile": null,
-      "readmeImagePath": null
+      "readmeImagePath": null,
+      "iconPath": null,
+      "iconFile": null
     },
     {
       "slug": "depot",
@@ -149,7 +151,9 @@
       },
       "posterPath": "hardware/poster.png",
       "posterFile": "depot.png",
-      "readmeImagePath": null
+      "readmeImagePath": null,
+      "iconPath": null,
+      "iconFile": null
     },
     {
       "slug": "derniere-rame",
@@ -215,7 +219,9 @@
       },
       "posterPath": "hardware/poster.png",
       "posterFile": "derniere-rame.png",
-      "readmeImagePath": null
+      "readmeImagePath": null,
+      "iconPath": null,
+      "iconFile": null
     },
     {
       "slug": "main-courante",
@@ -317,7 +323,9 @@
       },
       "posterPath": "hardware/poster.png",
       "posterFile": "main-courante.png",
-      "readmeImagePath": null
+      "readmeImagePath": null,
+      "iconPath": null,
+      "iconFile": null
     },
     {
       "slug": "seedfault",
@@ -465,7 +473,9 @@
       },
       "posterPath": "hardware/seedfault.webp",
       "posterFile": "seedfault.webp",
-      "readmeImagePath": null
+      "readmeImagePath": null,
+      "iconPath": "hardware/seedfault-icon.webp",
+      "iconFile": "seedfault.webp"
     }
   ],
   "problems": [
@@ -504,12 +514,21 @@
       "file": "hardware/product.yml",
       "field": "fileStatus",
       "message": "repository seedfault (hardware/product.yml): field `fileStatus`: unknown field — ignored, the product is published without it"
+    },
+    {
+      "kind": "comparison-impossible",
+      "severity": "notice",
+      "repo": ".github",
+      "release": null,
+      "file": "zurp-o-matic/snapshot.json",
+      "field": null,
+      "message": "the snapshot published (Lyondon-Finest-Metro-Service/.github, zurp-o-matic/snapshot.json): a catalog snapshot of contract 15, this engine compares contract 16 only — comparison impossible, nothing compared"
     }
   ],
   "comparison": {
     "repo": "Lyondon-Finest-Metro-Service/.github",
     "file": "zurp-o-matic/snapshot.json",
-    "state": "compared",
-    "products": 5
+    "state": "impossible",
+    "products": null
   }
 }

@@ -50,6 +50,7 @@ holds its sheet, `hardware/product.yml`. The site reads these elements in `hardw
 | Sheet (§ 2) | `hardware/product.yml` | Yes |
 | Poster (§ 3) | File named by `poster:` in the sheet | No |
 | Image of the README header (§ 3) | File named by `readmeImage:` in the sheet | No |
+| Icon (§ 3) | File named by `icon:` in the sheet | No |
 | Manual (§ 4) | `hardware/manual/` | No |
 
 The slug of the product, which names its header file, is the name of the repository in lower case.
@@ -77,6 +78,7 @@ The report of the site's build names the repository and the fault.
 | `status` | Yes | No | text: one of `released`, `works`, `closed` |
 | `poster` | No | No | text: path of the poster in `hardware/` (§ 3) |
 | `readmeImage` | No | No | text: the image the header of its README shows in place of the poster, by its path in `hardware/`, a file of one of the formats of the poster |
+| `icon` | No | No | text: the image the organisation README shows in its table of projects in place of the poster, by its path in `hardware/`, a file of one of the formats of the poster |
 | `kinds` | No | No | list of text: the natures of the project, each one of `hardware`, `firmware`, `software`, `web`, `custom` — an empty list declares none |
 | `custom` | No | No | text: what the project is, the label of the nature `custom`: written when `kinds` holds `custom`, and only then |
 | `url` | No | No | text: an https:// URL, the page of the project |
@@ -103,6 +105,7 @@ section: …
 status: …
 poster: …  # optional
 readmeImage: …  # optional
+icon: …  # optional
 kinds: …  # optional
 custom: …  # optional
 url: …  # optional
@@ -136,7 +139,7 @@ The report of the site's build and the check of a member name each fault and its
 | Latest release | Releases of the repository (§ 5) |
 | Licence | Licence GitHub detects in the `LICENSE` file of the repository |
 | Manual | Files of the manual (§ 4) |
-| Paths of the images | `poster:` and `readmeImage:` (§ 3) |
+| Paths of the images | `poster:`, `readmeImage:` and `icon:` (§ 3) |
 
 Do not write these elements in the sheet.
 
@@ -227,16 +230,17 @@ with several rows requires all of them.
 None of them fails the check. The build publishes the project whatever its natures, the strict mode
 included. Its report uses the words of the check.
 
-## 3. The poster and the image of the README header
+## 3. The poster, the image of the README header and the icon
 
-Both are optional.
+The three are optional and independent. Two of them may name the same file.
 
 | Field | Use |
 |---|---|
-| `poster:` | Shown by the site, and by the header of the product's README when no `readmeImage:` replaces it |
+| `poster:` | Shown by the site, by the header of the product's README when no `readmeImage:` replaces it, and by the organisation README when no `icon:` replaces it |
 | `readmeImage:` | Shown by the header of the product's README in place of the poster, and larger: a screenshot of its interface, for instance. The site keeps the poster |
+| `icon:` | Shown by the organisation README, in its table of projects, in place of the poster. The image is 100 pixels wide there: a logo or a simple drawing, readable at that size. The site receives it too, and shows it where it chooses |
 
-| Rule of both | Value |
+| Rule of the three | Value |
 |---|---|
 | File | In `hardware/`, named by its path inside that folder: no leading `/`, no `..` |
 | Formats | `.png`, `.jpg`, `.jpeg`, `.webp`, `.avif` |
@@ -244,17 +248,20 @@ Both are optional.
 
 | Case | Result | Report of the build and check of a member (§ 8) |
 |---|---|---|
-| No `poster:` in the sheet | Product published without a poster. The header shows the image of `readmeImage:`, or none | Notice, with the field: permitted |
-| File of `poster:` absent, out of `hardware/`, of another format, or not an image | Product published without a poster. The header shows the image of `readmeImage:`, or none | Fault, with the field |
+| No `poster:` in the sheet | Product published without a poster. The header shows the image of `readmeImage:`, or none. The organisation README shows the icon, or no image | Notice, with the field: permitted |
+| File of `poster:` absent, out of `hardware/`, of another format, or not an image | Product published without a poster. The header shows the image of `readmeImage:`, or none. The organisation README shows the icon, or no image | Fault, with the field |
 | No `readmeImage:` in the sheet | The header shows the poster | Nothing |
 | File of `readmeImage:` absent, out of `hardware/`, of another format, or not an image | Product published without it. The header shows the poster, or no image without a poster | Fault, with the field and the file |
+| No `icon:` in the sheet | The organisation README shows the poster, or no image without a poster | Nothing |
+| File of `icon:` absent, out of `hardware/`, of another format, or not an image | Product published without it. The organisation README shows the poster, or no image without a poster | Fault, with the field and the file |
 | Image of one of the formats, under the extension of another | Image published | Warning of the check only |
 
 A notice never fails the build of the site. A fault fails it when the organisation uses the strict mode.
 The check of a member passes on both, with a warning.
 
-A path out of `hardware/` is never read. A change of image may ask to paste the header
-again (§ 6).
+A path out of `hardware/` is never read. A change of `poster:` or `readmeImage:` may ask to
+paste the header again (§ 6). A change of `icon:` asks for nothing: each deployment writes the
+organisation README again.
 
 ## 4. The manual
 
