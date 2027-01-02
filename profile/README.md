@@ -17,11 +17,11 @@ Demonstration network of [zurp-o-matic](https://github.com/zUrp-Embedded/zUrp-O-
 
 <table>
 <tr>
-<td width="112"><a href="https://github.com/Lyondon-Finest-Metro-Service/Main-courante"><img src="https://github.com/Lyondon-Finest-Metro-Service/Main-courante/raw/HEAD/hardware/poster.png" alt="Main courante" width="100"></a></td>
+<td width="112"><a href="https://github.com/Lyondon-Finest-Metro-Service/Main-courante"><img src="https://github.com/Lyondon-Finest-Metro-Service/Main-courante/raw/HEAD/hardware/icon.png" alt="Main courante" width="100"></a></td>
 <td width="528"><b><a href="https://github.com/Lyondon-Finest-Metro-Service/Main-courante">Main courante</a></b><br>Le journal d'exploitation du réseau, tenu à la minute. / The network's operations log, kept to the minute.<br><sub><code>released</code> · <a href="https://github.com/Lyondon-Finest-Metro-Service/Main-courante/releases">v2.5.0</a></sub></td>
 </tr>
 <tr>
-<td width="112"><a href="https://github.com/Lyondon-Finest-Metro-Service/Derniere-rame"><img src="https://github.com/Lyondon-Finest-Metro-Service/Derniere-rame/raw/HEAD/hardware/poster.png" alt="Dernière rame" width="100"></a></td>
+<td width="112"><a href="https://github.com/Lyondon-Finest-Metro-Service/Derniere-rame"><img src="https://github.com/Lyondon-Finest-Metro-Service/Derniere-rame/raw/HEAD/hardware/icon.png" alt="Dernière rame" width="100"></a></td>
 <td width="528"><b><a href="https://github.com/Lyondon-Finest-Metro-Service/Derniere-rame">Dernière rame</a></b><br>L'heure du dernier départ, correspondances comprises. / The time of the last departure, connections included.<br><sub><code>released</code> · <a href="https://github.com/Lyondon-Finest-Metro-Service/Derniere-rame/releases">v0.9.1</a></sub></td>
 </tr>
 </table>
@@ -30,7 +30,8 @@ Demonstration network of [zurp-o-matic](https://github.com/zUrp-Embedded/zUrp-O-
 
 <table>
 <tr>
-<td colspan="2" width="640"><b><a href="https://github.com/Lyondon-Finest-Metro-Service/Consigne">Consigne</a></b><br>Des casiers automatiques, un code, aucune question. / Self-service lockers, one code, no questions.<br><sub><code>released</code> · <a href="https://github.com/Lyondon-Finest-Metro-Service/Consigne/releases">v1.2.0</a></sub></td>
+<td width="112"><a href="https://github.com/Lyondon-Finest-Metro-Service/Consigne"><img src="https://github.com/Lyondon-Finest-Metro-Service/Consigne/raw/HEAD/hardware/icon.png" alt="Consigne" width="100"></a></td>
+<td width="528"><b><a href="https://github.com/Lyondon-Finest-Metro-Service/Consigne">Consigne</a></b><br>Des casiers automatiques, un code, aucune question. / Self-service lockers, one code, no questions.<br><sub><code>released</code> · <a href="https://github.com/Lyondon-Finest-Metro-Service/Consigne/releases">v1.2.0</a></sub></td>
 </tr>
 </table>
 
@@ -38,7 +39,7 @@ Demonstration network of [zurp-o-matic](https://github.com/zUrp-Embedded/zUrp-O-
 
 <table>
 <tr>
-<td width="112"><a href="https://github.com/Lyondon-Finest-Metro-Service/Depot"><img src="https://github.com/Lyondon-Finest-Metro-Service/Depot/raw/HEAD/hardware/poster.png" alt="Dépôt" width="100"></a></td>
+<td width="112"><a href="https://github.com/Lyondon-Finest-Metro-Service/Depot"><img src="https://github.com/Lyondon-Finest-Metro-Service/Depot/raw/HEAD/hardware/icon.png" alt="Dépôt" width="100"></a></td>
 <td width="528"><b><a href="https://github.com/Lyondon-Finest-Metro-Service/Depot">Dépôt</a></b><br>Où dort chaque rame, et depuis quand. / Where each train sleeps, and since when.<br><sub><code>works</code></sub></td>
 </tr>
 </table>
